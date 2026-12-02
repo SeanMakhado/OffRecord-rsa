@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OFFRECORD® | Soweto Born</title>
 <meta name="description" content="OFFRECORD. Soweto Born streetwear. Oversized graphic tees, R450. Order on WhatsApp, delivered across South Africa.">
-<link rel="icon" href="images/logo-star.png">
+<link rel="icon" href="logo-star.png">
 <style>
   :root{--ink:#111;--muted:#8a8a8a;--line:#e6e6e6;--tile:#f3f3f3;--bg:#fff;--red:#d40000;--wa:#25D366}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -262,7 +262,7 @@
     <nav class="links">
       <a href="#" class="on">Home</a><a href="#new">New</a><a href="#limited">Limited</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#help">Contact</a>
     </nav></div>
-    <a href="#" class="logo"><img src="images/logo-wordmark-black.png" alt="OFFRECORD"></a>
+    <a href="#" class="logo"><img src="logo-wordmark-black.png" alt="OFFRECORD"></a>
     <div class="icons">
       <button onclick="toggleSearch()" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
       <a id="waTop" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></a>
@@ -318,7 +318,7 @@
 </div>
 
 <div class="edit" id="about">
-  <div class="pic" style="background-image:url(images/look-soweto.jpg)"></div>
+  <div class="pic" style="background-image:url(look-soweto.jpg)"></div>
   <div class="txt">
     <div class="label">About</div>
     <h3>Soweto born.<br>Off the record.</h3>
@@ -329,10 +329,10 @@
 </div>
 
 <div class="looks" id="lookbook">
-  <div style="background-image:url(images/look-red-bandana.jpg)"></div>
-  <div style="background-image:url(images/look-hot-rollers.jpg)"></div>
-  <div style="background-image:url(images/look-stoic-king.jpg)"></div>
-  <div style="background-image:url(images/look-bunny.jpg)"></div>
+  <div style="background-image:url(look-red-bandana.jpg)"></div>
+  <div style="background-image:url(look-hot-rollers.jpg)"></div>
+  <div style="background-image:url(look-stoic-king.jpg)"></div>
+  <div style="background-image:url(look-bunny.jpg)"></div>
 </div>
 
 <div class="info">
@@ -376,7 +376,7 @@
       <div><h4>Help</h4><a href="#help">Delivery</a><a href="#help">Size guide</a><a href="#help">FAQ</a><h4 style="margin-top:18px">Legal</h4><a onclick="openLegal('terms')" style="cursor:pointer">Terms and returns</a><a onclick="openLegal('privacy')" style="cursor:pointer">Privacy policy</a><a onclick="openLegal('info')" style="cursor:pointer">Business information</a></div>
       <div><h4>Contact</h4><div id="footContact" style="line-height:2"></div></div>
     </div>
-    <div class="big"><img src="images/logo-wordmark.png" alt="OFFRECORD"></div>
+    <div class="big"><img src="logo-wordmark.png" alt="OFFRECORD"></div>
     <div class="legal"><span>© <span id="yr"></span> OFFRECORD</span><span>Designed in Soweto, South Africa</span></div>
     <div class="bizline" id="bizline"></div>
   </div>
@@ -426,7 +426,7 @@
 </aside>
 
 <div class="legalwrap" id="legal">
-  <div class="lhead"><img src="images/logo-wordmark-black.png" alt="OFFRECORD">
+  <div class="lhead"><img src="logo-wordmark-black.png" alt="OFFRECORD">
     <div id="legalTabs"><button data-t="terms" onclick="openLegal('terms')">Terms and returns</button><button data-t="privacy" onclick="openLegal('privacy')">Privacy policy</button><button data-t="info" onclick="openLegal('info')">Business information</button></div>
     <button class="x2" onclick="closeLegal()" aria-label="Close">×</button></div>
   <div id="legalBody"></div>
@@ -463,14 +463,14 @@ const DELIVERY = [
 ];
 const SIZES = ["S","M","L","XL","XXL"];
 const CATS = ["Mzansi","Art & Icons","Statement","Caps"];
-const CAT_IMG = {"Mzansi":"images/look-made-in-soweto.jpg","Art & Icons":"images/look-holy-kickflip.jpg","Statement":"images/look-black-is-beautiful.jpg","Caps":"images/cap-five-panel.jpg"};
+const CAT_IMG = {"Mzansi":"look-made-in-soweto.jpg","Art & Icons":"look-holy-kickflip.jpg","Statement":"look-black-is-beautiful.jpg","Caps":"cap-five-panel.jpg"};
 /* TOP BANNER: the tees hanging at the top, left to right (use the product ids below).
    Use picker.html to choose them visually. 3 to 7 tees works best. */
 const HERO = "ALL";   // "ALL" = every tee hangs on the rail, packed tight. Or list ids, e.g. ["discipline","soweto"]
-const RACK_NECK = {"images/armoured-back.webp":[0.454,0.002],"images/black-is-beautiful-back.webp":[0.467,0.001],"images/boyz-1804-back.webp":[0.448,0.001],"images/bunny-back.webp":[0.459,0.001],"images/cant-lose-back.webp":[0.463,0.001],"images/cherubs-back.webp":[0.459,0.001],"images/city-letters-champagne-back.webp":[0.463,0.001],"images/city-letters-whisky-back.webp":[0.465,0.001],"images/discipline-back.webp":[0.445,0.001],"images/famous-back.webp":[0.442,0.001],"images/five-animals-back.webp":[0.436,0.001],"images/genius-back.webp":[0.434,0.002],"images/goat-back.webp":[0.464,0.001],"images/gusheshe-back.webp":[0.465,0.001],"images/holy-kickflip-back.webp":[0.501,0.001],"images/hot-rollers-back.webp":[0.465,0.001],"images/made-in-soweto-back.webp":[0.437,0.002],"images/night-drive-back.webp":[0.432,0.002],"images/no-dna-back.webp":[0.433,0.001],"images/only-fans-back.webp":[0.463,0.001],"images/only-fans-cassette-back.webp":[0.498,0.001],"images/problem-back.webp":[0.472,0.002],"images/red-bandana-back.webp":[0.464,0.001],"images/skull-bones-back.webp":[0.496,0.001],"images/smile-now-back.webp":[0.501,0.001],"images/soweto-back.webp":[0.462,0.002],"images/stoic-king-back.webp":[0.439,0.001],"images/stuck-in-the-90s-back.webp":[0.456,0.001],"images/the-flock-back.webp":[0.446,0.001],"images/tunnel-vision-back.webp":[0.464,0.001],"images/winner-back.webp":[0.463,0.001]};
+const RACK_NECK = {"armoured-back.webp":[0.454,0.002],"black-is-beautiful-back.webp":[0.467,0.001],"boyz-1804-back.webp":[0.448,0.001],"bunny-back.webp":[0.459,0.001],"cant-lose-back.webp":[0.463,0.001],"cherubs-back.webp":[0.459,0.001],"city-letters-champagne-back.webp":[0.463,0.001],"city-letters-whisky-back.webp":[0.465,0.001],"discipline-back.webp":[0.445,0.001],"famous-back.webp":[0.442,0.001],"five-animals-back.webp":[0.436,0.001],"genius-back.webp":[0.434,0.002],"goat-back.webp":[0.464,0.001],"gusheshe-back.webp":[0.465,0.001],"holy-kickflip-back.webp":[0.501,0.001],"hot-rollers-back.webp":[0.465,0.001],"made-in-soweto-back.webp":[0.437,0.002],"night-drive-back.webp":[0.432,0.002],"no-dna-back.webp":[0.433,0.001],"only-fans-back.webp":[0.463,0.001],"only-fans-cassette-back.webp":[0.498,0.001],"problem-back.webp":[0.472,0.002],"red-bandana-back.webp":[0.464,0.001],"skull-bones-back.webp":[0.496,0.001],"smile-now-back.webp":[0.501,0.001],"soweto-back.webp":[0.462,0.002],"stoic-king-back.webp":[0.439,0.001],"stuck-in-the-90s-back.webp":[0.456,0.001],"the-flock-back.webp":[0.446,0.001],"tunnel-vision-back.webp":[0.464,0.001],"winner-back.webp":[0.463,0.001]};
 const HERO_SINGLE = ["gothic","script","crown"];
 const HERO_IMG = {};
-const COLLARS = {"images/soweto.jpg":[[0.287,0.211],[0.709,0.205]],"images/goat.jpg":[[0.289,0.246],[0.712,0.24]],"images/made-in-soweto.jpg":[[0.305,0.229],[0.7,0.223]],"images/boyz-1804.jpg":[[0.297,0.234],[0.703,0.228]],"images/discipline.jpg":[[0.311,0.197],[0.686,0.191]],"images/red-bandana.jpg":[[0.29,0.222],[0.711,0.216]],"images/hot-rollers.jpg":[[0.29,0.224],[0.712,0.218]],"images/stoic-king.jpg":[[0.295,0.23],[0.702,0.224]],"images/cherubs.jpg":[[0.29,0.201],[0.702,0.195]],"images/the-flock.jpg":[[0.297,0.234],[0.703,0.228]],"images/black-is-beautiful.jpg":[[0.28,0.227],[0.711,0.221]],"images/bunny.jpg":[[0.296,0.197],[0.696,0.191]],"images/skull-bones.jpg":[[0.272,0.256],[0.728,0.25]],"images/no-dna.jpg":[[0.293,0.232],[0.695,0.226]],"images/gusheshe.jpg":[[0.29,0.224],[0.712,0.218]],"images/holy-kickflip.jpg":[[0.271,0.255],[0.729,0.249]],"images/winner.jpg":[[0.289,0.222],[0.711,0.216]],"images/famous.jpg":[[0.291,0.229],[0.702,0.223]],"images/cant-lose.jpg":[[0.291,0.224],[0.711,0.218]],"images/smile-now.jpg":[[0.271,0.256],[0.729,0.25]],"images/only-fans.jpg":[[0.29,0.225],[0.711,0.219]],"images/armoured.jpg":[[0.291,0.238],[0.71,0.232]],"images/five-animals.jpg":[[0.299,0.23],[0.697,0.224]],"images/night-drive.jpg":[[0.3,0.227],[0.696,0.221]],"images/stuck-in-the-90s.jpg":[[0.29,0.223],[0.709,0.217]],"images/tunnel-vision.jpg":[[0.29,0.223],[0.712,0.217]],"images/genius.jpg":[[0.295,0.236],[0.698,0.23]],"images/problem.jpg":[[0.28,0.222],[0.712,0.216]],"images/city-letters-whisky.jpg":[[0.294,0.24],[0.712,0.234]],"images/city-letters-champagne.jpg":[[0.287,0.238],[0.71,0.232]],"images/only-fans-cassette.jpg":[[0.27,0.256],[0.728,0.25]]};
+const COLLARS = {"soweto.jpg":[[0.287,0.211],[0.709,0.205]],"goat.jpg":[[0.289,0.246],[0.712,0.24]],"made-in-soweto.jpg":[[0.305,0.229],[0.7,0.223]],"boyz-1804.jpg":[[0.297,0.234],[0.703,0.228]],"discipline.jpg":[[0.311,0.197],[0.686,0.191]],"red-bandana.jpg":[[0.29,0.222],[0.711,0.216]],"hot-rollers.jpg":[[0.29,0.224],[0.712,0.218]],"stoic-king.jpg":[[0.295,0.23],[0.702,0.224]],"cherubs.jpg":[[0.29,0.201],[0.702,0.195]],"the-flock.jpg":[[0.297,0.234],[0.703,0.228]],"black-is-beautiful.jpg":[[0.28,0.227],[0.711,0.221]],"bunny.jpg":[[0.296,0.197],[0.696,0.191]],"skull-bones.jpg":[[0.272,0.256],[0.728,0.25]],"no-dna.jpg":[[0.293,0.232],[0.695,0.226]],"gusheshe.jpg":[[0.29,0.224],[0.712,0.218]],"holy-kickflip.jpg":[[0.271,0.255],[0.729,0.249]],"winner.jpg":[[0.289,0.222],[0.711,0.216]],"famous.jpg":[[0.291,0.229],[0.702,0.223]],"cant-lose.jpg":[[0.291,0.224],[0.711,0.218]],"smile-now.jpg":[[0.271,0.256],[0.729,0.25]],"only-fans.jpg":[[0.29,0.225],[0.711,0.219]],"armoured.jpg":[[0.291,0.238],[0.71,0.232]],"five-animals.jpg":[[0.299,0.23],[0.697,0.224]],"night-drive.jpg":[[0.3,0.227],[0.696,0.221]],"stuck-in-the-90s.jpg":[[0.29,0.223],[0.709,0.217]],"tunnel-vision.jpg":[[0.29,0.223],[0.712,0.217]],"genius.jpg":[[0.295,0.236],[0.698,0.23]],"problem.jpg":[[0.28,0.222],[0.712,0.216]],"city-letters-whisky.jpg":[[0.294,0.24],[0.712,0.234]],"city-letters-champagne.jpg":[[0.287,0.238],[0.71,0.232]],"only-fans-cassette.jpg":[[0.27,0.256],[0.728,0.25]]};
 /* ===== SECTIONS (edit these lists with product ids) ===== */
 const NEW_RELEASES = ["winner", "skull-bones", "smile-now", "stuck-in-the-90s", "red-bandana", "holy-kickflip", "cant-lose", "hot-rollers", "tunnel-vision", "only-fans", "only-fans-cassette", "gusheshe"];
 const LIMITED = ["cap-patch","cap-five-panel"];   // limited items (caps: only 20 each)
@@ -494,7 +494,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/red-bandana.jpg"
+   "Black": "red-bandana.jpg"
   },
   "desc": "Red paisley bandana portrait back print. OR globe front.",
   "hidden": false
@@ -506,7 +506,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/hot-rollers.jpg"
+   "Black": "hot-rollers.jpg"
   },
   "desc": "Rollers in, attitude on. Skeleton-hands front print.",
   "hidden": false
@@ -518,7 +518,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/skull-bones.jpg"
+   "Black": "skull-bones.jpg"
   },
   "desc": "Skull and crossbones made of tiny figures. OR chest logo.",
   "hidden": false
@@ -530,7 +530,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/gusheshe.jpg"
+   "Black": "gusheshe.jpg"
   },
   "desc": "The Gusheshe, floating. 'Ithemba Lamagumusha' in red on the front.",
   "hidden": false
@@ -542,7 +542,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/holy-kickflip.jpg"
+   "Black": "holy-kickflip.jpg"
   },
   "desc": "A nun mid-kickflip in a painted chapel. OR chest logo.",
   "hidden": false
@@ -554,7 +554,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/winner.jpg"
+   "Black": "winner.jpg"
   },
   "desc": "Falling notes down the back with a 'Winner.' definition. Bracket logo front.",
   "hidden": false
@@ -566,7 +566,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/cant-lose.jpg"
+   "Black": "cant-lose.jpg"
   },
   "desc": "'God is with me, I can't lose' over a winged warrior. Bracket logo front.",
   "hidden": false
@@ -578,7 +578,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/smile-now.jpg"
+   "Black": "smile-now.jpg"
   },
   "desc": "Mono portrait, bandana and a gold-toothed grin. OR chest logo.",
   "hidden": false
@@ -590,7 +590,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/only-fans.jpg"
+   "Black": "only-fans.jpg"
   },
   "desc": "Only Fans: the cooling kind. 'Does this shirt make my boobs look big?' front.",
   "hidden": false
@@ -602,7 +602,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/stuck-in-the-90s.jpg"
+   "Black": "stuck-in-the-90s.jpg"
   },
   "desc": "Stuck In The 90's: a cartoon-panel throwback back print. OR globe front.",
   "hidden": false
@@ -614,7 +614,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/tunnel-vision.jpg"
+   "Black": "tunnel-vision.jpg"
   },
   "desc": "Dark tunnel, four glowing figures. Bracket logo front.",
   "hidden": false
@@ -626,7 +626,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/only-fans-cassette.jpg"
+   "Black": "only-fans-cassette.jpg"
   },
   "desc": "Only Fans: the cooling kind. Mixtape cassette front print.",
   "hidden": false
@@ -638,7 +638,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/soweto.jpg"
+   "Black": "soweto.jpg"
   },
   "desc": "City series: sunset over the cooling towers with a fun fact about Soweto.",
   "hidden": false
@@ -650,7 +650,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Cream": "images/goat.jpg"
+   "Cream": "goat.jpg"
   },
   "desc": "The goat on the E30. Distressed OFFRECORD collar print, gritty full-back photo.",
   "hidden": false
@@ -662,7 +662,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/made-in-soweto.jpg"
+   "Black": "made-in-soweto.jpg"
   },
   "desc": "'Made in Soweto' with the Soweto Highway hijack-hotspot sign.",
   "hidden": false
@@ -674,7 +674,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/boyz-1804.jpg"
+   "Black": "boyz-1804.jpg"
   },
   "desc": "For the 1804. Big distressed type on the back, red chest logo.",
   "hidden": false
@@ -686,7 +686,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "White": "images/discipline.jpg"
+   "White": "discipline.jpg"
   },
   "desc": "Spartan warrior with vertical DISCIPLINE type down the back. Clean chest logo.",
   "hidden": false
@@ -698,7 +698,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/stoic-king.jpg"
+   "Black": "stoic-king.jpg"
   },
   "desc": "Crowned marble philosopher in shades on a deep red back print. OR globe front.",
   "hidden": false
@@ -710,7 +710,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "White": "images/cherubs.jpg"
+   "White": "cherubs.jpg"
   },
   "desc": "Armed marble cherubs on a deep red backdrop. Clean chest logo.",
   "hidden": false
@@ -722,7 +722,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/the-flock.jpg"
+   "Black": "the-flock.jpg"
   },
   "desc": "Three sheep in pink tracksuits with their shopping. Don't follow the flock.",
   "hidden": false
@@ -734,7 +734,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/black-is-beautiful.jpg"
+   "Black": "black-is-beautiful.jpg"
   },
   "desc": "Bold pop-art back print: Black is beautiful.",
   "hidden": false
@@ -746,7 +746,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/bunny.jpg"
+   "Black": "bunny.jpg"
   },
   "desc": "Red knitted bunny balaclava portrait. Full back print.",
   "hidden": false
@@ -758,7 +758,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/no-dna.jpg"
+   "Black": "no-dna.jpg"
   },
   "desc": "Joburg skyline and the SA flag between 'No DNA / Just RSA'.",
   "hidden": false
@@ -770,7 +770,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "White": "images/famous.jpg"
+   "White": "famous.jpg"
   },
   "desc": "Lady Liberty goes streetwear: graffiti 'Famous' tag and sticker-bomb back print.",
   "hidden": false
@@ -782,7 +782,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "White": "images/armoured.jpg"
+   "White": "armoured.jpg"
   },
   "desc": "All-over tactical-vest print front, dripping gothic OFF RECORD across the back.",
   "hidden": false
@@ -794,7 +794,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/five-animals.jpg"
+   "Black": "five-animals.jpg"
   },
   "desc": "The Big Five, the only five we trust. Rand-note collage back print.",
   "hidden": false
@@ -806,7 +806,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/night-drive.jpg"
+   "Black": "night-drive.jpg"
   },
   "desc": "White sports car, doors up, under the forest trees.",
   "hidden": false
@@ -818,7 +818,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/genius.jpg"
+   "Black": "genius.jpg"
   },
   "desc": "The genius facing the press. Full back photo print.",
   "hidden": false
@@ -830,7 +830,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/problem.jpg"
+   "Black": "problem.jpg"
   },
   "desc": "'If you need a problem, I'm here.' Back print.",
   "hidden": false
@@ -842,7 +842,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/city-letters-whisky.jpg"
+   "Black": "city-letters-whisky.jpg"
   },
   "desc": "OFF RECORD block letters filled with the city skyline. Whisky-glass front print.",
   "hidden": false
@@ -854,7 +854,7 @@ const PRODUCTS = [
   "price": 450,
   "tag": "",
   "images": {
-   "Black": "images/city-letters-champagne.jpg"
+   "Black": "city-letters-champagne.jpg"
   },
   "desc": "OFF RECORD block letters filled with the city skyline. Champagne-flute front print.",
   "hidden": false
@@ -866,7 +866,7 @@ const PRODUCTS = [
   "price": 300,
   "tag": "",
   "images": {
-   "Black": "images/cap-patch.jpg"
+   "Black": "cap-patch.jpg"
   },
   "desc": "Black six-panel cap with the OFF RECORD globe patch. Adjustable strap. Only 20 made.",
   "hidden": false,
@@ -879,7 +879,7 @@ const PRODUCTS = [
   "price": 300,
   "tag": "",
   "images": {
-   "Black": "images/cap-five-panel.jpg"
+   "Black": "cap-five-panel.jpg"
   },
   "desc": "Five-panel camp cap with the OR globe front print and top-panel badge. Only 20 made.",
   "hidden": false,
@@ -1136,7 +1136,7 @@ function renderPacked(){
   const rail=14, T=rail+Math.round(w*.18), H=Math.round(w*1.22);
   el.className="hang rail packed"; el.style.height=(T+H+16)+"px"; el.style.setProperty("--rail",(rail-2)+"px");
   const item=(p,i)=>{
-    const src=`images/${p.id}-back.webp`, n=RACK_NECK[src]||[.5,0];
+    const src=`${p.id}-back.webp`, n=RACK_NECK[src]||[.5,0];
     const arcTop=rail-3-T, stemTop=arcTop+13;
     return `<div class="ci" style="width:${w}px;margin-top:${T}px;margin-right:-${Math.round(w*.52)}px;z-index:${i+1}" onclick="openProduct('${p.id}')" title="${p.name}">
       <svg class="arc" viewBox="0 0 20 16" style="left:${n[0]*100}%;top:${arcTop}px" fill="none" stroke="#2b2b2b" stroke-width="2.3" stroke-linecap="round"><path d="M10 16 V11 C10 8 14 7.5 14 4.5 A4 4 0 1 0 6 4.5"/></svg>
